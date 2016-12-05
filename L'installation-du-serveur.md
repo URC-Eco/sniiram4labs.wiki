@@ -1,0 +1,1 @@
+Expliquer le processus d'installation du serveur (RAID, OS).
