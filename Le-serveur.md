@@ -1,0 +1,1 @@
+Description du hardware du serveur, de l'OS, du montage des disques.
