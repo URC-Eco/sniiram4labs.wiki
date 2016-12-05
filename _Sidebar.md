@@ -2,7 +2,7 @@
 
 Introduction
 
-  * [[Pourquoi sniiram4labs ?|Pourquoi-sniram4labs-%3F]]
+  * [[Pourquoi sniiram4labs ?|Pourquoi-sniram4labs]]
   * [[Description générale|Architecture-globale]]
 
 Matériel nécessaire
