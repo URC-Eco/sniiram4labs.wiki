@@ -1,0 +1,1 @@
+Description de la base de données et de la configuration.
