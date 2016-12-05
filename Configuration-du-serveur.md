@@ -1,0 +1,1 @@
+Les configurations importantes du serveur : sudo, admins, options de adduser.
