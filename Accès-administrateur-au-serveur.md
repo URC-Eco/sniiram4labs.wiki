@@ -1,0 +1,1 @@
+Comment accéder au serveur comme administrateur (SSH).
