@@ -23,3 +23,9 @@ Utilisation
 
   * [[Création d'un projet|Ajouter-une-base-de-données]]
   * [[Création d'un utilisateur|Ajouter-un-utilisateur]]
+
+Outils d'administration
+
+  * [[Les scripts|]]
+  * [[La sauvegarde|]]
+  * [[Les mises à jour|]]
