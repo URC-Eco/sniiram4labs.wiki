@@ -17,7 +17,7 @@ Installation
   * [[R|Configuration-de-R]]
   * [[RStudio|L'installation-de-RStudio]]
   * [[Autre outils|Autres-outils-système]]
-  * [[Configurations importantes|
+  * [[Configurations importantes|Configuration-du-serveur]]
 
 Utilisation
 
