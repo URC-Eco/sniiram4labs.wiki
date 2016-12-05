@@ -1,0 +1,1 @@
+Détailler le fonctionnement du script de création des tables SQL, en justifiant les étapes.
