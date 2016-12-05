@@ -1,1 +1,3 @@
 Comment un ajouter un projet dans la base de donnée.
+
+Créer un utilisateur au nom du projet. Mot de passe complexe, sinon vulnérabilité. Exporter les données depuis SAS (voir page spécifique). Monter le disque avec les données sur le serveur. Générer les fichiers .sql. Se connecter comme l'utilisateur du projet. Lancer les fichiers .sql. Que faire en cas d'erreur. Après succès mettre les fichiers .sql dans le /home du projet. Donner le nom et le mot de passe du projet aux utilisateurs autorisés.
