@@ -1,1 +1,1 @@
-Welcome to the sniiram4labs wiki!
+Bienvenue sur le wiki de sniiram4labs! Utilisez la table des matières sur le côté pour naviguer parmi les pages.
