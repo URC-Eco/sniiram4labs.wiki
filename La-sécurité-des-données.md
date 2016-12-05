@@ -1,0 +1,1 @@
+Description des méthodes pour garantir la sécurité des données.
