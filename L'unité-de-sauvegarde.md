@@ -1,0 +1,1 @@
+Expliquer le type de matériel nécessaire pour l'unité de sauvegarde.
