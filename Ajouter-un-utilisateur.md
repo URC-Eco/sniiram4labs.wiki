@@ -34,7 +34,7 @@ Les autres informations à renseigner sont optionnelles.
 
 # Sauvegarde
 
-Si vous utilisez une [[sauvegarde externe]] des données des utilisateurs une étape supplémentaire est nécessaire. En effet comme les dossiers `home` des utilisateurs ne sont pas lisibles par d'autres utilisateurs, le programme de sauvegarde ne pourra pas y avoir accès. Pour qu'il puisse quand même lire ces dossiers il faut changer le groupe propriétaire avec l'outil `chown`.
+Si vous utilisez une [[sauvegarde externe]] des `home` des utilisateurs, une étape supplémentaire est nécessaire. En effet comme les dossiers `home` des utilisateurs ne sont pas lisibles par d'autres utilisateurs, le programme de sauvegarde ne pourra pas y avoir accès. Pour qu'il puisse quand même lire ces dossiers il faut changer le groupe propriétaire avec l'outil `chown`.
 
 Par exemple si l'utilisateur de la sauvegarde s'appelle `snapshot` et le nouvel utilisateur `alice` :
 
