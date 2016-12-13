@@ -1,4 +1,4 @@
-L'ajout d'un nouvel utilisateur RStudio se fait en créant un nouvel utilisateur Linux (tout utilisateur Linux non administrateur sert de login RStudio). 
+L'ajout d'un nouvel utilisateur RStudio se fait en créant un nouvel utilisateur Linux (tout utilisateur Linux non administrateur et avec un répertoire `home` sert de login RStudio). 
 
 # Configuration
 
