@@ -24,9 +24,9 @@ Il est maintenant possible de créer un utilisateur avec `adduser`, par exemple 
 sudo adduser alice
 ```
 
-Créer un mot de passe complexe : il est possible d'accéder à RStudio par le réseau avec ce login.
+Créer un mot de passe complexe : il est possible d'accéder à RStudio par le réseau avec ce login. Il est conseillé d'utiliser la [[fonction prédéfinie]] `genpass(10)`.
 
-**Un mot de passe simple créé une vulnérabilité.**
+**Un mot de passe trop simple créé une vulnérabilité.**
 
 Une fois connecté à `R` l'utilisateur pourra modifier son mot de passe avec la [[fonction prédéfinie]] `password()`.
 
