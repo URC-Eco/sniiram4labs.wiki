@@ -4,7 +4,7 @@ L'ajout d'un nouvel utilisateur RStudio se fait en créant un nouvel utilisateur
 
 Avant de créer les utilisateurs il faut modifier la configuration de l'outil `adduser` pour ne pas que les fichiers des utilisateurs soient lus par d'autres personnes. En effet ces fichiers peuvent contenir des données et des codes d'accès spécifiques à des projets auxquels tous les utilisateurs n'ont pas accès.
 
-**Ne pas effectuer cette étape créé une vulnérabilité.**
+**Oublier d'effectuer cette étape créé une vulnérabilité.**
 
 [[Accéder au serveur]] par `ssh`.
 
