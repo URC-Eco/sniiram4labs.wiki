@@ -4,7 +4,7 @@ L'ajout d'un nouvel utilisateur RStudio se fait en créant un nouvel utilisateur
 
 Avant de créer les utilisateurs il faut modifier la configuration de l'outil `adduser` pour ne pas que les fichiers des utilisateurs soient lus par d'autres personnes. En effet ces fichiers peuvent contenir des données et des codes d'accès spécifiques à des projets auxquels tous les utilisateurs n'ont pas accès.
 
-[|Accéder au serveur] par `ssh`.
+[[Accéder au serveur]] par `ssh`.
 
 Editer `/etc/adduser.conf` :
 
@@ -22,7 +22,7 @@ Il est maintenant possible de créer un utilisateur avec `adduser`, par exemple 
 sudo adduser alice
 ```
 
-Créer un mot de passe complexe : il est possible d'accéder à RStudio par le réseau avec ce login. Une fois connecté à `R` l'utilisateur pourra modifier son mot de passe avec la [|fonction prédéfinie] `password()`.
+Créer un mot de passe complexe : il est possible d'accéder à RStudio par le réseau avec ce login. **Un mot de passe simple créé une vulnérabilité.** Une fois connecté à `R` l'utilisateur pourra modifier son mot de passe avec la [[fonction prédéfinie]] `password()`.
 
 Les autres informations à renseigner sont optionnelles.
 
